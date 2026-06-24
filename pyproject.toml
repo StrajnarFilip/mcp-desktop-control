@@ -8,10 +8,13 @@ authors = [
 ]
 license = {text = "GPL-3.0"}
 readme = "README.md"
-requires-python = ">=3.14"
+requires-python = ">=3.11"
 dependencies = [
+    "mcp[cli]>=1.28,<2"
 ]
 
+[project.scripts]
+mcp-desktop-control = "mcp_desktop_control.server:main"
 
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]
